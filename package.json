@@ -25,7 +25,7 @@
   "devDependencies": {
     "@biomejs/biome": "^2.6.11",
     "@types/express": "5.0.6",
-    "@types/express-serve-static-core": "5.1.4",
+    "@types/express-serve-static-core": "5.1.5",
     "@types/jest": "^30.0.0",
     "@types/multer": "^2.3.0",
     "@types/supertest": "^7.2.1",
